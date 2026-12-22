@@ -1,7 +1,7 @@
 # Agile-Team-Project
 ## project Description 
 this project is developed as part of an Agile practical assigement to understand team collaboration and version control 
-##team Members 
+## team Members 
 - student A
 - student B
 - student C
@@ -10,6 +10,6 @@ this project is developed as part of an Agile practical assigement to understand
 - Agile Board
 - Markdown
 ## Branching Strategy
--main :stable code
--feature branches: individual features
+- main :stable code
+- feature branches: individual features
 
